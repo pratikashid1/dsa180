@@ -1,4 +1,4 @@
-package Patterns.Math;
+package Patterns.Math.Easy;
 
 public class closest {
     static int closestNumber(int n, int m) {

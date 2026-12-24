@@ -1,4 +1,4 @@
-package Patterns.Math;
+package Patterns.Math.Easy;
 
 import java.util.Scanner;
 
