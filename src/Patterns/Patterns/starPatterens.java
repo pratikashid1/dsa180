@@ -331,6 +331,6 @@ public class starPatterens {
 
     static void main(String[] args) {
         int n = 4;
-        pattern22(n);
+        pattern20(n);
     }
 }
